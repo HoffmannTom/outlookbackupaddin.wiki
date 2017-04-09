@@ -1,4 +1,4 @@
-**Project description**
+# Project description
 
 Since Office 2010 the tool "Outlook Add-in: Personal Folders Backup" doesn't seem to be updated any more.
 
@@ -10,8 +10,8 @@ The plugin is freeware under the Apache license 2.0. You can use it for private 
 
 The new installer automatically detects 32 or 64 Bit Office installations and activates the plugin accordingly.
 
- 
-***
+# History
+
 
 
 2017-03-24
