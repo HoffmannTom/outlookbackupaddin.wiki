@@ -37,7 +37,7 @@ If the above mentioned facts couldn't convince you and you still insist on backi
 HKEY_CURRENT_USER\SOFTWARE\CodePlex\BackupAddIn\Settings
 Set value of key: "ShowOSTFiles" to "True"
 
-This change can also be made via command prompt:
+This change can also be made via command prompt:  
 
 reg Add HKCU\SOFTWARE\CodePlex\BackupAddIn\Settings /v ShowOSTFiles /f /t REG_SZ /d True
 
