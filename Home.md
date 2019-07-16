@@ -4,7 +4,7 @@ Since Office 2010 the tool "Outlook Add-in: Personal Folders Backup" doesn't see
 
 Thus I wrote a similar tool for backing up the pst-files. This plugins provides a configuration window within Outlook and calls a backup program (when closing Outlook) when the configured time interval has expired.
 
-It works with Microsoft Outlook 2016 / 2013 / 2010 and let's you choose which pst files you want to backup. A configuration window is added to outlook to set the backup interval and destination directory. When outlook is closed, the program checks the last backup date and triggers the copy process if necessary.
+It works with Microsoft Outlook 2019 / 2016 / 2013 / 2010 and let's you choose which pst files you want to backup. A configuration window is added to outlook to set the backup interval and destination directory. When outlook is closed, the program checks the last backup date and triggers the copy process if necessary.
 
 The plugin is freeware under the Apache license 2.0. You can use it for private and commercial purposes for free. If you have any suggestions for improvements, you can use the discussion page. The source can be downloaded and modified if you comply with the license.
 
