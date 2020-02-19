@@ -1,4 +1,4 @@
-If you are getting the error message "failed to copy file", perhaps in combination with "incorrect function" and you are using kasperky software for malware protection, the follwing steps might help:
+If you are getting the error message "failed to copy file", perhaps in combination with "incorrect function" and you are using kaspersky software for malware protection, the follwing steps might help:
 
 1.     Open Kaspersky Settings
 2.     Open Protection
